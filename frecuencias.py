@@ -61,7 +61,7 @@ file.write(f"{texto_encabezado}\n{texto_mejor_pendiente}\n{texto_menor_pendiente
 file.close()
 
 ax.set(xlim=(0, 17), xticks=np.arange(0, 17, 1), xlabel="n",
-       ylim=(-0.01, 1.3), yticks=np.arange(-0.01, 1.3, 0.1), ylabel="Longitud [m]", title="n vs L")
+       ylim=(-0.01, 1.3), yticks=np.arange(-0.01, 1.3, 0.1), ylabel="Longitud [m]", title="L vs n")
 
 
 ax.axhline(y=0, color='black', linewidth=1)
