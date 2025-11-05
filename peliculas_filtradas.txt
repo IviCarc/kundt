@@ -1,0 +1,9 @@
+Rating promedio: 7.92, Rating minimo: 6.9, Rating máximo: 9.0
+
+Titulo, Año, Duracion, Rating
+Tenet, 2020, 150 min, 7.3
+The Batman, 2022, 176 min, 7.9
+Joker, 2019, 122 min, 8.4
+The Martian, 2015, 144 min, 8.0
+Nope, 2022, 130 min, 6.9
+Oppenheimer, 2023, 180 min, 9.0
